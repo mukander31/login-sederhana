@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "poppins";
+  box-sizing: border-box;
+}
+body {
+    background-image: url(asset/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-items: center;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10rem;
+}
+
+.card {
+    background-color: white;
+    padding: 3rem 3rem;
+    border-radius: 1rem;
+    box-shadow: 0px 2px 13px 3px rgba(0, 0, 0, 0.9);
+    opacity: 0.7;
+}
+
+.judul {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.masukan input, button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    width: 25rem;
+    height: 2.7rem;
+    box-sizing: border-box;
+    border-radius: 0.9rem;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3 ease;
+    border: none;
+    box-shadow: 0px 2px 15px 3px rgba(0, 0, 0, 0.9);
+}
+
+
+.masukan button {
+    margin-top: 2rem;
+    background-color: #1055C9;
+}
+
+.masukan button:hover {
+    cursor: pointer;
+    color: #fff;
+}
